@@ -7,5 +7,6 @@ Welcome to the TO85 wiki!
 ### Miscellaneous Topics
 
 * [TO85's QMake Variables](qmake-variables)
+* [Building Qt6 from Source](BuildQt6)
 
 
